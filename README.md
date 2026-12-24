@@ -1,26 +1,33 @@
 # 9mm Revived
 
-![Progress](https://img.shields.io/badge/progress-15%25-orange)
+![Progress](https://img.shields.io/badge/progress-70%25-yellowgreen)
 
 > 9mm is a game by Gameloft. This is a non-commercial fan project, not affiliated with Gameloft. The game was pulled from the stores years ago. This repo is my private archive, please don't share the release files.
 
-## Status: work in progress (~15%)
+## Status: work in progress (~70%)
 
-There's no release yet. The game doesn't run on modern phones yet: the APK installs and opens, but it doesn't draw anything on screen.
+There's no release yet. The game now runs on a modern phone (tested on a Snapdragon 8 Gen 2): menus, saves, Continue and all 12 levels load and play.
 
 ```
-[███░░░░░░░░░░░░░░░░░]  15%
+[██████████████░░░░░░]  70%
 ```
 
 **Done**
 - the original game (version 1.0.1) and its data analyzed: archive and texture formats, and what the old downloader and license check did
-- the whole engine recompiled ahead of time to 64-bit code: 23,336 of 23,336 functions
-- an APK that installs and opens without the old Gameloft downloader
+- the whole engine recompiled ahead of time to 64-bit code (23,336 of 23,336 functions), on by default
+- all 12 levels load and play, with saves and Continue working, and the game resumes fine after Home
+- full screen on tall displays, at the full resolution of the screen
+- 60 fps, with the game speed still correct
+- 4x anti-aliasing on Snapdragon, and the highest graphics profile on phones with enough memory
+- textures and shaders checked on other drivers too: the old PVRTC textures are decoded by the loader, and every shader compiles on ANGLE (stricter than the Adreno driver)
+- no more freezes from the dead Gameloft tracking servers
 
 **Next**
-- first frame on screen, then the menus and the first mission
-- the recompiled 64-bit engine turned on by default
-- textures on every GPU: most of the game's textures are in a format that today's phones can't read
+- crash reports and recovery, and a settings screen (anti-aliasing on/off, fps limit)
+- a test on a phone without Snapdragon (MediaTek, Exynos, Tensor)
+- touch on wide screens and controller support
+- the buttons for dead online services and multiplayer removed
+- the game data packed inside the APK, then the first release
 
 ## The plan
 
